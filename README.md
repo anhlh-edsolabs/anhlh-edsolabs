@@ -1,37 +1,37 @@
-# Repository Migration Notice
+# Hey There! Repo Move Alert 🚀
 
-This repository (originally at https://github.com/anhlh-edsolabs) has been renamed and moved to https://github.com/anhlh2311.
+Yo, just a heads up—this repo (the old one at https://github.com/anhlh-edsolabs) has gotten a fresh new name and spot: https://github.com/anhlh2311. Time for an upgrade! 😎
 
-Please update your bookmarks, remotes, and any references to the new URL.
+Make sure to tweak your bookmarks, git remotes, and any sneaky references to point to the new digs.
 
-For more details on GitHub username changes, see [GitHub's documentation](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-user-account-settings/changing-your-github-username).
+Curious about how GitHub handles username swaps? Check out their chill guide here: [GitHub's docs](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-user-account-settings/changing-your-github-username).
 
 ---
 
-## Migration Steps Guide
+## Easy-Peasy Migration Guide 🛠️
 
-If you have cloned repositories, used NPM packages, or referenced content from the old username, follow these steps to update:
+If you've got clones, NPM goodies, or links hanging around from the old username, no sweat! Here's a fun step-by-step to get you sorted:
 
-1. **Update Git Remotes in Local Clones**:
-   - For each cloned repository, run:  
+1. **Freshen Up Those Git Remotes**:
+   - For each local clone, hit up your terminal and run:  
      `git remote set-url origin https://github.com/anhlh2311/<repo-name>.git`  
-     Replace `<repo-name>` with the actual repository name.
+     (Swap in your actual repo name—easy peasy!)
 
-2. **Update Dependencies and References**:
-   - In your projects, search for and replace any hardcoded URLs or references to `anhlh-edsolabs` with `anhlh2311`.
-   - For NPM packages published under the old username: Check `package.json` for `repository` fields and update them if needed. Install updated versions from NPM once republished.
+2. **Hunt Down and Swap References**:
+   - Scour your projects for any old `anhlh-edsolabs` mentions and flip 'em to `anhlh2311`.  
+   - For my NPM packages: Peek at `package.json` for repo fields and update if needed. Grab the fresh versions from NPM once I republish 'em.
 
-3. **Handle Forks and Contributions**:
-   - Forks of old repositories should automatically redirect, but update your fork's remote URL as in step 1.
-   - Contributions (PRs, issues) will remain intact and redirect to the new location.
+3. **Forks and Contributions? Piece of Cake**:
+   - Forks auto-redirect (GitHub magic!), but update your fork's remote like in step 1 for good measure.  
+   - Your PRs, issues, and contribs? They're all good and will zip over to the new spot.
 
-4. **NPM-Specific Updates**:
-   - If you're using my published NPM packages, run `npm update` after I've republished them under the new username. Monitor for any breaking changes in package metadata.
+4. **NPM Vibes Update**:
+   - Using my packages? Just `npm update` after the republish. Keep an eye out for any metadata mischief.
 
-5. **External Links and Tools**:
-   - Update any bookmarks, CI/CD configurations, or API integrations pointing to the old username.
-   - Gists and profile links do not redirect—access them via the new username directly.
+5. **Tidy Up External Stuff**:
+   - Refresh bookmarks, CI/CD setups, or APIs that were chilling with the old name.  
+   - Pro tip: Gists and profile links don't redirect—head straight to the new username for those.
 
-If you encounter issues, feel free to open an issue in the new repository or contact me.
+Stuck or something's wonky? Drop an issue in the new repo or holler at me. Let's keep the code flowing! 🎉
 
 Updated: January 06, 2026
